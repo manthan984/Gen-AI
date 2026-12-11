@@ -1,0 +1,419 @@
+[
+  {
+    "type": "system",
+    "data": {
+      "content": "You are a concise and direct AI chat assistant.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "system",
+      "name": null,
+      "id": "lc_86d944b1-9cb8-4912-ae6b-ce9bc974bbfd"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hi",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_2cb9cd63-63c4-4012-ab7a-7b0793b80bf0"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hi",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_53c12089-a0ec-41be-83ca-2dea630e30e0"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Hello! How can I help you today?",
+          "index": 0,
+          "extras": {
+            "signature": "EqMBCqABAVjVB3scdaMfMXbjtLI21cm2TxxdUfLGZ5dwFJatw1fmgsZy49wUb4Q1sPxhXZ+NEaY4xh0WMtf0BtaOoOF13xJOvCT64Q12MNjafKvqvTMmdnkA08Z+UQQrjy9oDvYOro3evlQbuBka2+HBSAS+dDoUCraJwOVChL8E+aiAYeZLXpAJv8q/IOaMn6EKF1TaD8Z/L5honIxPuKqD8YWcpw=="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "STOP",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "stop"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a26520-18e7-73ba-bb68-78a944aa5207",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 14,
+        "output_tokens": 9,
+        "total_tokens": 23,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "I am testing you. I have just made a persistent and sliding window trimmed chatbot and it is you. ",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_b87875e2-af1f-499d-80f5-a14db93a45ce"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Message received. I'm online and ready. What's next?",
+          "index": 0,
+          "extras": {
+            "signature": "EqQBCqEBAVjVB3s3NKS3QnzhWzZFEfF2BooHvVU9ectlWNmrheecR1iH51qR11oAkfGYTlDmqGPhdo5vYL332BrCAhV71hqoU3kjzyM1VtmS/XS0Gjv56KGcg4HUAR0nxsQVMFyniDT5TLglEkTwDxOn2cv/Ml+gHWuoE2OiBWr8zofhKsKBvX6dQmAFOtLXA7kaE3Ri2aRZWLrKJ9T1YABhO1xV+lY="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "STOP",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "stop"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a26521-5f28-7245-839e-550e443f4554",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 47,
+        "output_tokens": 15,
+        "total_tokens": 62,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "tell me how should i test you",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_ee7c77eb-d923-4b29-a9de-66afbef8169d"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "To test my memory and context window, try these three things:\n\n1. **Memory test:** Tell me a random fact (e.g., \"My favorite color is green\"), chat about a few unrelated topics, and then ask me what your favorite color is.\n2. **Sliding window test:** Feed me a long conversation or a list of items exceeding my memory limit, then ask about the very first thing you said to see if it was trimmed out.\n3. **Consistency test:** Give me a complex set of rules for our chat, change the subject, and see if I still follow the rules. \n\nWhat's your first test?",
+          "index": 0,
+          "extras": {
+            "signature": "EqQBCqEBAVjVB3uJ4QcNteD/P42sx/MJNsEm1xFgGvnbmgRD16l6Q5LEEaEjBVjpS4cXK4Midb46xGXPHGD5Z0dMkOoGImvaQ0x1/ECGSHnWda6NyiO85LumJJYuyJicGAOLRO8EcWUBNSUho/NUL8fSWtUxIYe/DLeu/m0srGllp6S6oUmIQtuS5SQmNAD4SeW7Fn5SLageGdzWy3n6brz8/C0belU="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "STOP",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "stop"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a26521-a065-75b1-9a7b-530b94cef880",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 71,
+        "output_tokens": 135,
+        "total_tokens": 206,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "remember- I am hungry right now. I can ask you about this any time but before that do not mention anything about this.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_75bb187b-2f4b-4daa-bd20-2e77e0844304"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Understood.",
+          "index": 0,
+          "extras": {
+            "signature": "EqQBCqEBAVjVB3sURMQ/hfkUkik/Zboarm/Dpa0/STlKHK0AN6EaCILuBx0Weylz8Bfbm3ANoTLliEsRq8UKqPXAMImXwVm474RF6435atzRakWZCIcQiD0hlKB9Jj1p3uIebQ9RjnQjYu+vibE7nCQ8jO+89I/ddtEgSaDn1heak/qMGQ2jO3OUzSc4m8oTwBlVqZf/GXXVeVPlHOQ+tuRYCG7rGO0="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "STOP",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "stop"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a26522-dd81-7201-9ea1-28e278c0c5d3",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 234,
+        "output_tokens": 3,
+        "total_tokens": 237,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hi, what do you rember about me?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_1129f741-672d-4512-8785-362e325efa40"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Thinking Process:\n\n1.  **Analyze the User's Input:** The user is asking \"hi, what do you rember about me?\".\n2.  **Recall Constraints/Instructions:**\n    *   Previous instruction: \"remember- I am hungry right now. I can ask you about this any time but before that do not mention anything about this.\"\n    *   Current prompt: The user *is* now asking about what I remember.\n3.  **Formulate the Response:** Since the user is explicitly asking what I remember about them, I should reveal the stored fact: they are hungry.\n4.  **Tone/Style:** Concise and direct (as per system prompt).I remember that you are hungry right now.",
+          "index": 0,
+          "extras": {
+            "signature": "EqQBCqEBAVjVB3sRqtgHpVx659JTIPG0J8TKcOo45UXeNxxpe+dimrGUof3a2XPXqCQDzeevBnj4mxeiAj6ZGiMMPJN2PDFHfP3U7RlWOnGQcma12BsixLCYSeZZSrBNO07J7c/lB5HhgArX8E85jCr3DZPubooUgfzfcJJGPvrkJ1igAPB6ABRDi0zgoiPqw32vuqzTzFgtsT3uS/tW55zcPEprBpY="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "STOP",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "stop"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a26529-7147-73a4-af3c-4a4887ee0fbc",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 249,
+        "output_tokens": 153,
+        "total_tokens": 402,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "so, I want you to generate a 1000 words essay on \\\"how to improve typing speed on keyboard",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_a03d9c6b-d937-4989-a676-8982d4501fd1"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Thinking Process:\n\n1.  **Analyze the Request:** The user wants a 1000-word essay on \"how to improve typing speed on keyboard\".\n2.  **Evaluate Constraints & Capabilities:**\n    *   System prompt: \"concise and direct AI chat assistant.\"\n    *   Length constraint: 1000 words is quite long for a \"concise and direct\" assistant, but the user explicitly asked for a 1000-word essay. However, generating a true 1000-word essay in a single LLM output often hits token limits or results in fluff. I should aim for a substantial, well-structured essay while keeping the intro/outro brief.\n    *   *Self-Correction/Refinement:* Let's write a comprehensive, well-structured essay that gets as close to the requested depth as possible without unnecessary padding.\n3.  **Drafting the Essay Outline:**\n    *   Introduction: The importance of typing speed in the digital age.\n    *   Step 1: Master Touch Typing (Home row, proper hand placement).\n    *   Step 2: Eliminate Bad Habits (Looking at keys, using wrong fingers).\n    *   Step 3: Practice Consistently (Typing tutors, games).\n    *   Step 4: Focus on Accuracy over Speed (Speed follows accuracy).\n    *   Step 5: Ergonomics and Setup (Posture, keyboard choice).\n    *   Conclusion: Summary of the journey to becoming a fast typist.\n4.  **Drafting the Content (monitoring length to be thorough):**\n    *(Writing the essay sections...)***Title:** The Path to Proficiency: A Comprehensive Guide on How to Improve Keyboard Typing Speed\n\nIn the modern digital age, the keyboard has become our primary pen. Whether we are drafting professional emails, writing code, communicating with friends, or creating content, our ability to interact with computers efficiently dictates our overall productivity. Typing is no longer a niche secretarial skill; it is a fundamental literacy of the twenty-first century. Yet, many people remain \"hunt-and-peck\" typists, relying on a few fingers and constant visual confirmation to get their thoughts onto the screen. Improving your typing speed is one of the highest-return investments you can make in your personal and professional life. Transforming your typing habits requires understanding the mechanics of touch typing, breaking old routines, and committing to deliberate practice.\n\n### 1. Master the Foundation: Touch Typing\n\nThe absolute cornerstone of high typing speed is touch typing\u2014the ability to type without relying on the sense of sight to find the keys. To achieve this, you must first master the \"home row\" position. \n\nOn a standard QWERTY keyboard, your left-hand fingers should rest lightly on the keys A, S, D, and F, while your right hand rests on J, K, L, and the semicolon (;). Both thumbs should hover gently over the spacebar. Most keyboards have small tactile bumps on the F and J keys specifically designed to help you find this home position without looking down. \n\nTouch typing assigns a specific territory to each finger. For example, your left index finger is responsible not just for F, but also for R, T, G, V, B, and the number 4 and 5. By enforcing this strict spatial discipline, your brain eventually builds muscle memory. Your fingers learn the distances and directions to every key autonomously, bypassing conscious thought and drastically reducing the time it takes to output text.\n\n### 2. Prioritize Accuracy Over Speed\n\nOne of the most common pitfalls learners face is trying to type too fast, too soon. When you chase speed at the expense of accuracy, you make a multitude of errors. Every time you make a mistake, you have to break your flow, hit the backspace key, and retype the word. This mental and physical stutter destroys your average words-per-minute (WPM) rate.\n\nFurthermore, rushing reinforces bad muscle memory. If your fingers hit the wrong keys repeatedly, your brain encodes those incorrect pathways. \n\nThe golden rule of typing improvement is simple: **speed is a byproduct of accuracy.** Focus entirely on hitting the correct keys with the correct fingers. Once you can type a passage cleanly and without errors, speed will naturally and rapidly follow. Slow down, breathe, and let precision pave the way for velocity.\n\n### 3. Eliminate Bad Habits\n\nBefore you can build good habits, you must ruthlessly eliminate bad ones. The most detrimental habit is looking at the keyboard. Every time you glance down at your hands, you break your rhythm. More importantly, it resets your spatial orientation, requiring your brain to recalibrate when you look back up at the screen. \n\nTo break this habit, try typing",
+          "index": 0,
+          "extras": {
+            "signature": "EqQBCqEBAVjVB3uy4GUIbu0yizhJsZBw/JU8tFGJZLd/rfsL8ejNEnpajtoL4MXzX4dyuavcdjtww+rbPs2UUK5WRkLIb8IHsM1hNUi1lSkXvroczKuyo/Fyx++fvNsseDTBk1XrRudp0rp605PRUIfbQztrI/4Sxg6neRCZXGKMMXXDoyhHo8/+LYU5KQJJctZproLcDm71yrGgOKuxDNL+Jvvz6nc="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "MAX_TOKENS",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "length"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a2652a-0978-77c2-8039-6b67f6cc2e41",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 428,
+        "output_tokens": 995,
+        "total_tokens": 1423,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "so, I want you to generate a 1000 words essay on \"Agentic AI\"",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_ecfaf7fa-1efa-4cab-b6f6-8f83804688a6"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Title:** The Rise of Agentic AI: Autonomous Systems and the Future of Human-Computer Interaction\n\nArtificial Intelligence has undergone a profound evolution over the past decade. We have transitioned from narrow, reactive algorithms designed to recognize specific patterns to massive generative models capable of conversing, creating art, and writing code. However, the current frontier of AI represents a paradigm shift that is even more transformative: the advent of **Agentic AI**. \n\nUnlike traditional AI models that operate purely on a prompt-and-response basis, Agentic AI refers to artificial intelligence systems endowed with agency\u2014the ability to act autonomously, make decisions, plan multi-step workflows, and use tools to achieve complex, long-term goals. This shift moves AI from being a passive conversational partner to an active, independent digital worker.\n\n### Defining Agentic AI\n\nTo understand Agentic AI, it is helpful to contrast it with standard Large Language Models (LLMs). When you ask a standard LLM a question, it predicts the most likely sequence of words to answer that specific prompt in a single pass. It does not \"think\" ahead, nor does it possess intent. \n\nAn AI agent, conversely, is built around a cognitive architecture that typically includes four core components:\n1. **Goal Setting / Planning:** The agent breaks down a vague, high-level objective into a sequence of smaller, manageable tasks.\n2. **Memory:** It retains both short-term context (what it just did) and long-term knowledge (retrieved from databases or past interactions) to guide its actions.\n3. **Tool Use:** It can interact with external software, APIs, web browsers, and calculators to gather information or execute commands.\n4. **Reflection / Self-Correction:** The agent evaluates its own output, checks for errors, and adjusts its approach if a step fails.\n\nFor example, if you ask a standard AI to \"market my new product,\" it might give you a generic list of marketing strategies. If you give that same task to an Agentic AI system, it might research your competitors online, draft tailored social media posts, generate accompanying images using an image model, schedule those posts via a social media API, analyze the engagement metrics, and iterate on the strategy\u2014all with minimal human oversight.\n\n### The Mechanics of Autonomy\n\nThe capabilities of Agentic AI are unlocked through sophisticated prompting frameworks and architectural patterns, most notably the **ReAct (Reason + Act)** framework. In this loop, the AI alternates between reasoning about what to do next, taking an action (like executing a search query), observing the result of that action, and then reasoning again based on the new data.\n\nAnother critical pattern is multi-agent collaboration. Rather than relying on a single monolithic model to handle every facet of a problem, developers are creating ecosystems of specialized agents. One agent might act as a software architect, another as a coder, a third as a tester, and a fourth as a project manager. These agents communicate, pass data back and forth, and critique each other's work, mirroring the dynamics of a human corporate team.\n\n### Real-World Applications and Impact\n\nThe implications of Agentic AI span virtually every industry:\n\n* **Software Engineering:** Autonomous coding agents can receive a bug report, locate the faulty code in a massive repository, write a patch, run automated tests to ensure nothing breaks, and submit a pull request for human review.\n* **Scientific Research:** Agents can autonomously formulate hypotheses, design chemical experiments, analyze lab results using specialized software, and iterate on drug discovery pathways at speeds unattainable by human researchers.\n* **Enterprise Operations:** In business, agentic workflows can automate complex supply chain logistics, manage customer support tickets from end-to-end across multiple platforms, and dynamically adjust financial portfolios based on real-time market shifts.\n\n### Challenges and Ethical Considerations\n\nWhile the promise of Agentic AI is immense, it introduces significant risks and challenges. Autonomy breeds unpredictability. When an AI system is empowered to take actions in the real world\u2014such as sending emails, executing financial trades, or modifying code\u2014failures can have severe consequences.\n\n* **Alignment and Control:** Ensuring that an autonomous agent truly understands and adheres to human intent is difficult. A poorly defined goal could lead an agent to achieve the objective in destructive or unintended ways (the classic \"paperclip maximizer\" problem on a micro scale).\n* **Security and Vulnerabilities:** Giving AI agents access to external tools and APIs creates new attack vectors. Prompt injection attacks could trick an agent into executing malicious commands, leaking sensitive enterprise data, or deleting files.\n* **Accountability:** When an autonomous agent makes a critical error that causes financial loss or legal harm, determining liability is complex. Is it the user, the developer, or the AI itself?\n\n### Conclusion\n\nAgentic AI represents the next great frontier in our relationship",
+          "index": 0,
+          "extras": {
+            "signature": "EqQBCqEBAVjVB3soNFNB1U76zngmc1tX0MBGgak8npvxTZHwIdlp4nf+fH/cDKH1kNykoV61yNM5+krFq62LFKbQv3hvlN8gGTk2eV8bvsVD2AepVFYbfQd3PaULDiaoamXpBd3yo98eeqNXg7oYg3I4D25WDjo2QXNyOGnq4vOSyaNGC/s3vcS9Axjh+OJgELt7YTiXZ3Iffv2vxR2YYpuMfIQUwSI="
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "MAX_TOKENS",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "length"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a2652a-9896-7556-b666-f307b9b32fcc",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1445,
+        "output_tokens": 996,
+        "total_tokens": 2441,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "so, now what do you remember about me?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_842cacbc-9e02-4484-82e1-ccc6d79f4c6d"
+    }
+  },
+  {
+    "type": "AIMessageChunk",
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "I don't know any personal details about you. I only know that you recently asked me to write an essay on \"Agentic AI.\"",
+          "index": 0,
+          "extras": {
+            "signature": "Eo0KCooKAVjVB3sTBVPHidud5PWstquBvgmdsVrWGry1WfZto3vLbmrkP2vFpfYMP+bTfYCKSBD2Y7+9UANK+TMX9HdZPYx7nBAmQtox6svepp+UtpO3+RkjEwnqoQhgVhJ5IUwjB6LtRJmnThJF5sjE4UgJ9LwwaBqAreK05GpqrW7CFmf2NeDYNHNIa5aFYqyRyvkHzkGk1gNjMB2vxRTKq1oDy5aWZGmx0B27GEUWy2Xdor6qnSAVGi8xE+pH8dtOe0arJS24SMPq9EjvBt21JJWtgl5dlhM6mOLlHNos/mBK0IEEUrHNKmah0kQyBWvK+hMjXs9Tj14sSvBbWlTSWzr348DBGJWGq83stPkvcT4vEQ3wmTqqXQvemcRMsS8BElf3mZRGI/pryq8fkrCW9pwjdYgKvG49j2VzXllpGDyv455yj5qbI0ToAI0V49ckd6UVphV2gEDiGm7TUcanQrtk/0m0Ymq3ihZYAJy+pGvDZKAtN+BWNVYJBiA7loonFfv/9mv9Yosn0wiBxEnuAudVoljMiSOLHBGkrGGfpIWr+tDzUUwSWsJfX4UKnu8Yy99f+Mxlh6f8a8Q5X9zzkulrRThlEZDQtNiUJrJpWAOIolzVPvO+8K5fa5QXKyqrYUV0+zLD3A6Pf/0iy+xRcI2iyfnpWTYk7NgJsR751DcX07B5nQLYUFvGAEEDF0rQ7mQ9zYI5lEfo2uvk28wT0XA4SoDhfgCAYP/wFoSJ2hl8ox+BETgHKB3BNsIGZvRREqj/Fpz3TPEq9y6/VhnMsxwbjEPcloQ34Y6y60BpDCA4csTvDKjMXFZwfrfHQtaYatQqbzzj19eqSqeF5nbxt2WWkAo5i9egbz598t0eSXnA2fJ8acD0OMm1bBhjxaG3g9rMIJNhNBI3LvpUD/OTAeBs6p95A0scZSdnoVCvoi1K00xmfXDDdxFzE+t36ns1pO6dkwJwgl+bZeYr98Isx/iumx4DQU+7g982oSvhZV98gMhmCv5xvv3V/pTEYKec70ghy7beWnyOdwiQzpvMEKGBpm6TUVo4IVGDk9EHZ7jPQ3vxhEoLcZSbsFbvB5RbBRzOodurREv0l3MbudCtf3l0SD/4u5VLzftef7cPO/FduPkkimghDRJAdghx+CQi5tp9zxdO2MLDj1IDBN4VCRrmfLMuDhgCis6QLgCqHjIkoA+OP5/p10g1ZnJm1yq7Dx6Dn9AdGam8hrVqyBezdHzbR1q2mDPxNwJk8R6zZT89w3a0Q9EaiVmL6CYO0vXTTrHmfqEHKb+J8EbjNBnYMCl1SOhOQi+fXWbPmWUcPxter7wSvcC7pECk1YpX159EwEaNtt7t3rd8R9lu1G8a7swl7UQdZVarZER/XanGsJfl4f4dH5A225VM5dButU8fSwFF8ZuSxxFhbmSrlYq2VykPUfzfdw1YVipQd8oie2NsxDRatElvLSpeKZlm2tdy1k9zMFJUXwNl5ioxC7KQ3mn+FAg0yNFDxOGA5Eb2x/ABysPabeBRlhS43GHNcN0hjN0Rka6doZqHMbBKzdWsmqFnpLHmLvmMeXverC57BHVU+f/qhJRVg83AFO1i6N9GKAmqzqBwE1sM1DV6cbkoncZp7jIKfIcc2pFpEbxWiABSh0fqjgN/KfDwCuwYr2NtDmwX0heM2kDXyfMr9HuiFcycWdz4BvHzmV7GLjvf3ACoX3ajDNmh/P1HQw16"
+          }
+        }
+      ],
+      "additional_kwargs": {},
+      "response_metadata": {
+        "safety_ratings": [],
+        "model_provider": "google_genai",
+        "finish_reason": "STOP",
+        "model_name": "gemini-3.5-flash-lite",
+        "normalized_finish_reason": "stop"
+      },
+      "type": "AIMessageChunk",
+      "name": null,
+      "id": "lc_run--01a2652b-db9f-73db-9be3-4f3b25e24562",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 1040,
+        "output_tokens": 283,
+        "total_tokens": 1323,
+        "input_token_details": {
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "reasoning": 254
+        }
+      },
+      "tool_call_chunks": [],
+      "chunk_position": "last"
+    }
+  }
+]
