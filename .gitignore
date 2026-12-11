@@ -1,0 +1,10 @@
+.venv/
+.env
+.env.*
+.env.example
+tests
+
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.vscode

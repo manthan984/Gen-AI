@@ -1,0 +1,12 @@
+# LangChain + LangGraph fundamentals
+langchain
+langgraph
+
+# Google Gemini integration for LangChain
+langchain-google-genai
+
+# Load environment variables from .env
+python-dotenv
+
+# VS Code Jupyter notebook kernel
+ipykernel
